@@ -1,0 +1,41 @@
+﻿# Local docs / design artifacts
+backend/plantUML/
+KNOWLEDGE_BASE.md
+
+# Node / Frontend artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+!frontend/.env.example
+
+# IDE / Editor local settings
+.vscode/
+
+# Build outputs
+**/target/
+**/build/
+
+# Python artifacts
+**/.venv/
+**/__pycache__/
+**/*.pyc
+
+# Generic local noise
+*.log
+*.tmp
+*.swp
+
+.agent/
+.codex/
+.github/
+.planning
+implementation_plan.md
+data.txt
+CV.tex
+Report Template
+Report
+diagram
+Collection Report
+docs
